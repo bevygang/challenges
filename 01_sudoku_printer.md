@@ -4,7 +4,7 @@ In den ersten Challenges werden wir uns erst einmal auf Rust konzentrieren. Für
 
 ## ASCII Art Greeter
 
-Zuerst werden wir uns ein wenig mit ASCII-Art beschäftigen. Frei nach dem Vorbild der Rust-Crate `ferris-says` wollen wir ASCII-Art verwenden, um ein Programm zu schreiben, das Grüße generiert.
+Zuerst werden wir uns ein wenig mit ASCII-Art beschäftigen. Frei nach dem Vorbild der Rust-Crate `ferris-says` das ASCII-Bilder mit dem Rust-Maskottchen Ferris generiert, wollen wir ASCII-Art verwenden, um ein Programm zu schreiben, das Grüße generiert.
 
 ```
  ______________
