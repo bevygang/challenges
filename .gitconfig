@@ -1,0 +1,6 @@
+[user]
+    name = Bevy Gang
+    email = bevygang@pm.me
+
+[core]
+    sshCommand = ssh -i ~/.ssh/id_bevygang_mbp21
